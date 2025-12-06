@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Employee Management System – GlassEMS</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="app-bg"></div>
+
+    <header>
+      <div class="logo">
+        <div class="logo-circle"></div>
+        <span>GlassEMS</span>
+      </div>
+      <nav class="nav-links">
+        <button class="nav-btn" data-nav="home">Home</button>
+        <button class="nav-btn" data-nav="login">Login</button>
+        <button class="nav-btn" data-nav="register">Register</button>
+        <button class="nav-btn" data-nav="dashboard">Dashboard</button>
+      </nav>
+    </header>
+
+    <main class="page-wrapper">
+      <section class="hero-grid">
+        <div class="glass-card">
+          <div class="hero-tag">
+            <span>Task-02</span>
+            <span>Employee Management System</span>
+          </div>
+
+          <h1 class="hero-heading">
+            Manage your employees in a <span style="color:#4cc9f0;">glass</span>
+            smooth way.
+          </h1>
+
+          <p class="hero-subtext">
+            A secure full-stack web app where administrators can create, read,
+            update, and delete employee records with authentication and proper
+            validation.
+          </p>
+
+          <div style="margin-top: 18px; display:flex; gap:10px; flex-wrap:wrap;">
+            <button class="btn-primary" data-nav="login">
+              Get started – Login
+            </button>
+            <button class="btn-ghost" data-nav="register">
+              New here? Register
+            </button>
+          </div>
+
+          <div class="hero-badge-row">
+            <span class="hero-badge">Node.js + MongoDB</span>
+            <span class="hero-badge">Authentication &amp; CRUD</span>
+            <span class="hero-badge">Glassmorphism UI</span>
+          </div>
+        </div>
+
+        <div class="glass-card hero-stats">
+          <div class="hero-stat-pill">
+            <span>Secure Login</span>
+            <span>JWT + Hashed Passwords</span>
+          </div>
+          <div class="hero-stat-pill">
+            <span>Employee CRUD</span>
+            <span>Create · Read · Update · Delete</span>
+          </div>
+          <div class="hero-stat-pill">
+            <span>Validation</span>
+            <span>Required fields &amp; checks</span>
+          </div>
+          <div class="hero-stat-pill">
+            <span>UI</span>
+            <span>Full glassmorphism with hover effects</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

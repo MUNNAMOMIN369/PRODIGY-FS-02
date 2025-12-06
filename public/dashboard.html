@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dashboard – GlassEMS</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="app-bg"></div>
+
+    <header>
+      <div class="logo">
+        <div class="logo-circle"></div>
+        <span>GlassEMS</span>
+      </div>
+      <nav class="nav-links">
+        <button class="nav-btn" data-nav="home">Home</button>
+        <button class="nav-btn" data-nav="login">Login</button>
+        <button class="nav-btn" data-nav="register">Register</button>
+        <button class="nav-btn" data-nav="dashboard">Dashboard</button>
+      </nav>
+    </header>
+
+    <main class="page-wrapper">
+      <div class="dashboard-wrapper">
+        <div class="glass-card">
+          <div class="dashboard-header-row">
+            <div>
+              <h2 class="dashboard-title">Employee Overview</h2>
+              <p style="font-size:0.85rem;opacity:0.86;" id="welcomeText">
+                Loading user...
+              </p>
+            </div>
+
+            <div style="display:flex; gap:8px; align-items:center;">
+              <button class="btn-ghost" id="logoutBtn">Logout</button>
+            </div>
+          </div>
+
+          <!-- Add/Update employee quick row -->
+          <form id="employeeForm" class="employee-form-row">
+            <input
+              type="text"
+              id="empName"
+              placeholder="Name"
+              required
+            />
+            <input
+              type="email"
+              id="empEmail"
+              placeholder="Email"
+              required
+            />
+            <input
+              type="text"
+              id="empPosition"
+              placeholder="Position"
+              required
+            />
+            <input
+              type="text"
+              id="empDept"
+              placeholder="Department"
+              required
+            />
+            <input
+              type="number"
+              id="empSalary"
+              placeholder="Salary"
+              required
+            />
+            <button class="btn-primary" type="submit" id="empSubmitBtn">
+              Add
+            </button>
+          </form>
+          <div id="empFormError" class="error-msg"></div>
+
+          <div class="table-wrapper" style="margin-top:18px;">
+            <table class="table-glass">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Email</th>
+                  <th>Position</th>
+                  <th>Department</th>
+                  <th>Salary</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="employeeTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>
